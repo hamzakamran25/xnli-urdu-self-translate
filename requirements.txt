@@ -1,0 +1,14 @@
+torch
+transformers
+accelerate
+sentencepiece
+bitsandbytes
+huggingface_hub
+pandas
+pyarrow
+numpy
+scikit-learn
+scipy
+sacrebleu
+matplotlib
+tabulate
